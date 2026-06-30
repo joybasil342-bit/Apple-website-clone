@@ -1,0 +1,400 @@
+body{
+    margin: 0;
+    padding-top: 0;
+}
+
+*{
+    margin: 0;
+}
+
+.header{
+    width: 100%;
+    height: 100px;
+    background-color:whitesmoke ;
+}
+
+.header-contents{
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.header-contents h4 {
+    color: rgb(122, 111, 111);
+    font-weight: 400; 
+}
+
+.sub-header{
+    width: 100%;
+    height: 120px;
+    background-color: white;
+}
+
+.sub-header-text{
+    height: 150px;
+    display: flex;
+    padding-top: 80px;
+}
+
+.sub-header-text h3{
+    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+     font-weight: 400; 
+}
+
+.sub-header-text span{
+   color: blue;
+}
+
+.sub-header-contents{
+    width: 100%;
+    height: 120px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pluse-btn{
+   position: relative;
+   left: 50%;
+   bottom: 70px;
+}
+
+.pluse-btn-image{
+    width: 40px;
+    height: 40px;
+}
+
+.middle-body{
+   width: 100%;
+   min-height: 500px;
+   height: auto;
+   background-color: whitesmoke;
+}
+
+.middle-body-text{
+    display: flex;
+    justify-content: space-between;
+   padding-top: 100px;
+   margin-bottom: 100px;
+}
+
+.middle-body-text1 h1{
+    font-size: 120px;
+    padding-left: 30px;
+    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+}
+
+.middle-body-text2{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    padding-right: 8px; 
+    gap: 1px;
+}
+
+.middle-body-text2 h2{
+    font-size: 40px;
+    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+    padding-right: 30px;
+    margin: 0;
+}
+
+.middle-body-text3{
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+   align-items: flex-end;
+   padding-right: 30px;
+   margin-top: 20px;
+}
+
+.middle-body-text3 a{
+    text-decoration: none;
+    color: blue;
+}
+
+.gadget-scroll-container{
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    align-items: center;
+}
+
+.gadget img {
+    max-height: 200px; 
+    object-fit: contain;
+}
+
+.gadget span{
+    width: 200px;
+    margin-left: 50px;  
+}
+
+.scroll-wrapper{
+    position: relative;
+    width: 100%;
+}
+
+.scroll-arrow-btn {
+    position: absolute;
+    top: 50%;
+    right: 20px; 
+    transform: translateY(-50%);
+    
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: rgba(232, 232, 237, 0.7); 
+    backdrop-filter: blur(8px);
+    border: none;
+    cursor: pointer;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10; 
+}
+
+.arrow-icon {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-top: 2.5px solid #434344;
+    border-right: 2.5px solid #434344;
+    transform: rotate(45deg);
+    margin-right: 2px;
+}
+
+
+.prev-btn {
+    left: 20px;  
+}
+
+.next-btn {
+    right: 20px; 
+}
+
+
+.arrow-icon {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-top: 2.5px solid #434344;
+    border-right: 2.5px solid #434344;
+}
+
+.backward {
+    transform: rotate(225deg); 
+    margin-left: 2px;          
+}
+
+.forward {
+    transform: rotate(45deg); 
+    margin-right: 2px;         
+}
+
+.middle-text{
+    padding: 30px;
+}
+
+.middle-text h2{
+   font-size: 35px;
+   font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+}
+
+.middle-text span{
+   font-size: 35px;
+   font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+   color: gray;
+}
+
+.main-accessories-container {
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;      
+}
+
+.accessories-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px 40px;          
+}
+
+.accessories-card {
+    display: flex;
+    flex-direction: column;
+    
+    width: 400px;
+    height: 600px;
+    flex-shrink: 0;             
+    
+    border-radius: 28px;          
+    background-color: #ffffff;
+    padding: 30px;
+    box-sizing: border-box;       
+    position: relative;
+              
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); 
+}
+
+.card-img{
+    position: relative;
+    top: 180px;
+   
+}
+
+.variety{
+    font-weight: bold;
+}
+
+.price{
+    font-size: large;
+    padding-bottom: 20px;
+}
+
+.dark-card{
+    background-color: black;
+    color: white;
+}
+
+.middle-text2{
+   margin: 40px;
+}
+
+.middle-text2 h2{
+    font-size: 35px;
+    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+}
+
+.middle-text2 span{
+    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+    color: gray;
+}
+
+.middle-blog-container {
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;       
+}
+
+.blog-card-container {
+    display: flex;
+    gap: 24px;
+    padding: 10px 40px;          
+}
+
+.blog-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    
+    width: 320px;
+    height: 320px;
+    flex-shrink: 0;             
+    
+    border-radius: 24px;         
+    background-color: #ffffff;
+    padding: 30px;
+    box-sizing: border-box;
+    
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04); 
+}
+
+.blog-card h2 {
+    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+    font-size: 27px;
+}
+
+.text-blue{
+    color: rgb(0, 123, 255);
+     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+}
+
+.text-violet{
+    color: rgb(149, 52, 149);
+     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+}
+
+.text-green{
+    color: green;
+     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+}
+
+.text-rainbow{
+ 
+    color: rgb(214, 60, 22);
+     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+    
+}
+
+.middle-text3{
+  margin: 30px;
+}
+
+.middle-text3 span{
+  color: gray;
+}
+
+.middle-text3 h2 {
+    font-size: 35px;
+    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+}
+
+.blog-container2{
+    width: 100%;
+    overflow-x: scroll;
+    height: 800px;
+}
+
+.blog-container2-row{
+    display: flex;
+   margin: 30px;
+    gap: 25px;
+    height: 600px;
+}
+
+.blog-card2{
+     display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    
+    width: 700px;
+    height: 650px;
+    flex-shrink: 0;             
+    
+    border-radius: 24px;         
+    background-color: #ffffff;
+    padding: 30px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04); 
+}
+
+.blog-card2 img{
+    height: 500px;
+    width: 500px;
+    padding-top: 20px;
+}
+
+.blog-card2 h2{
+    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+    font-size: 34px;
+}
+
+.blog-card2 h4{
+    font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+
+
+
+

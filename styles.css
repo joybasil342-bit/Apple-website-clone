@@ -241,7 +241,11 @@ body{
     position: relative;
               
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.accessories-card:hover{
+    transform: scale(1.03);
 }
 
 .card-img{
@@ -306,6 +310,10 @@ body{
     
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04); 
+}
+
+.blog-card:hover{
+    transform: scale(1.05);
 }
 
 .blog-card h2 {
@@ -396,6 +404,10 @@ body{
     font-family: Avantgarde, TeX Gyre Adventor, URW Gothic L, sans-serif;
     font-weight: 400;
     font-size: 20px;
+}
+
+.blog-card2:hover{
+    transform: scale(1.03);
 }
 
 .middle-text4{
